@@ -1,9 +1,19 @@
 h1 {
-    color: violet;
+    color: rgb(218, 115, 132);
+    font-size: 15px
+}
+body{
+    background-color:rgb(228, 148, 122)
+}
+p {
+    border: 3px solid rgb(204, 78, 110)
 }
 
 h2 {
-    color: purple;
+    color:rgb(77, 11, 31)
+}
+
+    color: violet;
 }
 
 p {
