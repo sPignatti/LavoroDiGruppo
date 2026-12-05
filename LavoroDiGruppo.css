@@ -12,4 +12,10 @@ p {
     border: 2rem solid orchid;
     color:darkkhaki;
     background-color:blueviolet;
+    font-size: 67%;
+}
+
+h2 {
+    color:rgb(116, 40, 40);
+    background-color:fuchsia;
 }
