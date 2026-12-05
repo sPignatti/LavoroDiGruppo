@@ -1,4 +1,13 @@
-h1 {
+
+ul {
+    background-color: orange;
+
+}
+
+p {
+    border: 5px solid green;
+
+}
     color: rgb(218, 115, 132);
     font-size: 15px
 }
