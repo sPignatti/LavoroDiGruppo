@@ -8,6 +8,18 @@ body{
 p {
     border: 3px solid rgb(204, 78, 110)
 }
+
 h2 {
     color:rgb(77, 11, 31)
+}
+
+    color: violet;
+}
+
+p {
+    background-color: lightsteelblue;
+}
+
+body {
+    border: lightslategray;
 }
