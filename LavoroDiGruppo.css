@@ -1,7 +1,3 @@
-body {
-    background-color: springgreen;
-}
-
 h1 {
     background-color: aliceblue;
     border: 5px solid cornflowerblue;
@@ -9,13 +5,35 @@ h1 {
 }
 
 p {
-    border: 2rem solid orchid;
     color:darkkhaki;
     background-color:blueviolet;
     font-size: 67%;
 }
 
 h2 {
-    color:rgb(116, 40, 40);
     background-color:fuchsia;
+}
+
+ul {
+    background-color: orange;
+
+}
+
+body{
+    background-color:rgb(228, 148, 122)
+}
+p {
+    border: 3px solid rgb(204, 78, 110)
+}
+
+h2 {
+    color:rgb(77, 11, 31)
+}
+
+p {
+    background-color: lightsteelblue;
+}
+
+body {
+    border: lightslategray;
 }
