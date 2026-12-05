@@ -1,16 +1,24 @@
+h1 {
+    background-color: aliceblue;
+    border: 5px solid cornflowerblue;
+    color:darkgoldenrod;
+}
+
+p {
+    color:darkkhaki;
+    background-color:blueviolet;
+    font-size: 67%;
+}
+
+h2 {
+    background-color:fuchsia;
+}
 
 ul {
     background-color: orange;
 
 }
 
-p {
-    border: 5px solid green;
-
-}
-    color: rgb(218, 115, 132);
-    font-size: 15px
-}
 body{
     background-color:rgb(228, 148, 122)
 }
@@ -20,9 +28,6 @@ p {
 
 h2 {
     color:rgb(77, 11, 31)
-}
-
-    color: violet;
 }
 
 p {
